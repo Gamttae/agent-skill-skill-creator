@@ -1,6 +1,6 @@
 ---
 name: skill-creator
-description: Scaffold and validate agent skills so anyone can make a skill that actually triggers. Scaffolds a new skill from a name and description, and lints an existing one for the things that keep it from loading: missing frontmatter, a description that does not say when to use it, a name that breaks the pattern, a SKILL.md too long to load cheaply, and scripts referenced but missing. The description is the trigger, and repeatable steps belong in scripts, not prose. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use before writing a new skill from scratch, or when a skill never triggers.
+description: "Scaffold and validate agent skills so anyone can make a skill that actually triggers. Scaffolds a new skill from a name and description, and lints an existing one for the things that keep it from loading: missing frontmatter, a description that does not say when to use it, a name that breaks the pattern, a SKILL.md too long to load cheaply, and scripts referenced but missing. The description is the trigger, and repeatable steps belong in scripts, not prose. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use before writing a new skill from scratch, or when a skill never triggers."
 ---
 
 # Skill creator
